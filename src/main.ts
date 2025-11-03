@@ -126,6 +126,7 @@ const activarProtocoloUrgencia = (pacientes: Pacientes[]): boolean => {
     ) {
       activarProtocolo = true;
     }
+    break;
   }
 
   return activarProtocolo;
